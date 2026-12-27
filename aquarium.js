@@ -4,6 +4,8 @@
     'use strict';
 
     const main = document.querySelector('main');
+    // Without the reef stylesheet the canvases would displace the entire page.
+    if (getComputedStyle(main).position === 'static') return;
     const profile = main.querySelector('.profile');
     const bed = main.querySelector('.seabed');
     const toggle = document.querySelector('.reef-toggle');
