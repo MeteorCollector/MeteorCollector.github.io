@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Yuqian Shao (邵钰乾), a master’s student at ReThinkLab, Shanghai Jiao Tong University. Research in autonomous driving, large language and vision models, and world models.">
         <title>MeteorCollector's Electric Wasteland</title>
-        <script src="indexanim.js" type="text/javascript"></script>
         <link rel="stylesheet" href="indexstyle.css">
+        <script src="aquarium.js" defer></script>
     </head>
     <body>
-        <div class="circles-container"></div>
         <header>
             <nav>
                 <ul>
@@ -25,75 +25,165 @@
                 <h1>MeteorCollector</h1>
                 <blockquote>Let us be, first and above all, kind, then honest<br>and then let us never forget each other.</blockquote>
             </section>
-            <section class="list">
-                <h2>About Me</h2>
-                <p class="txt">I'm Yuqian Shao (邵钰乾), currently a master's student of Shanghai Jiaotong University.</p>
-                <p class="txt">I major in computer science, and my research interest includes autonomous driving and large langauge/vision models.</p>
-                <p class="txt">Feel free to contact me. Have a nice day.</p>
-                <p class="ref"><a href="https://github.com/MeteorCollector" target="_blank">Github</a> | <a href="mailto:shao-yq@sjtu.edu.cn" target="_blank">E-mail</a></p>
-                <!-- <p class="ref"><a href="https://meteorcollector.github.io/archive" target="_blank">>> visit old site</a></p> -->
-            </section>
-            <section class="list">
-                <h2>Education</h2>
-                <p class="ref"><a href="http://tfls.tj.edu.cn/index.html" target="_blank">Tianjin Foreign Languages School (Junior High)</a></p>
-                <p class="ref"><a href="http://nkzx.tj.edu.cn/" target="_blank">Tianjin Nankai High School (Senior High)</a></p>
-                <p class="ref"><a href="https://dii.nju.edu.cn/main.htm" target="_blank">Kuang Yaming Honors School, Nanjing University (Bachelor)</a></p>
-                <p class="ref"><a href="https://www.cs.sjtu.edu.cn/", taget="_blank">School of Computer Science, Shanghai Jiaotong University (Master, undergraduate)</a></p>
-                <h2>Academic Publications & Projects</h2>
-            </section>
-            <section class="gallery">
-                <div class="card">
-                    <div class="square-image">
-                        <img src="images/b2dvl_abstract_module.png" alt="b2dvl">
+            <div class="profile">
+                <section class="bio" id="about" aria-labelledby="name">
+                    <div class="identity">
+                        <h2 id="name">Yuqian Shao <span lang="zh-CN">邵钰乾</span></h2>
+                        <div class="contact">
+                            <a href="mailto:shao-yq@sjtu.edu.cn">
+                                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+                                    <rect x="2" y="4.5" width="20" height="15" rx="2"></rect>
+                                    <path d="m3 6 9 7 9-7"></path>
+                                </svg>shao-yq@sjtu.edu.cn
+                            </a>
+                            <a href="https://github.com/MeteorCollector">
+                                <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 .7a11.6 11.6 0 0 0-3.7 22.6c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 5.9 0C17.4 4.6 18.4 5 18.4 5c.7 1.6.3 2.9.2 3.2.8.8 1.2 1.9 1.2 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.6 11.6 0 0 0 12 .7Z"></path>
+                                </svg>GitHub
+                            </a>
+                        </div>
                     </div>
-                    <div class="info">
-                        <h3><a href="https://thinklab-sjtu.github.io/Bench2Drive-VL/"><b>Bench2Drive-VL:</b> Tools and Benchmarks for Closed-Loop Autonomous Driving with Vision-Language Models</a></h3>
-                        <p>Xiaosong Jia*, <b>Yuqian Shao*</b>, Zhenjie Yang, Qifeng Li, Zhiyuan Zhang, Junchi Yan, Zuxuan Wu, Yu-Gang Jiang</p>
-                        <p><strong>Under review</strong></p>
-                        <small>To achieve a full-task closed-loop evaluation of vision-language models (VLMs) for autonomous driving, we developed an evaluation framework that enables a VLM to control vehicles in the CARLA simulator while dynamically generating driving-related visual question answering (VQA) pairs based on the current scenario, and requiring the VLM to provide answers. <b><i>To our knowledge, this is the first framework to dynamically generate full-task VQAs.</i></b> The open-source release includes a complete suite of debugging and visualization tools.</small>
-                    </div>
-                </div>
+                    <p>I’m currently a master’s student in computer science at <a href="https://thinklab.sjtu.edu.cn/">ReThinkLab</a>, Shanghai Jiao Tong University (SJTU), under the supervision of <a href="https://cs.sjtu.edu.cn/jzhspjs/1358.html">Prof. Junchi Yan</a>.</p>
+                    <p>My research interests include autonomous driving, large language and vision models, and world models.</p>
+                </section>
 
-                <div class="card">
-                    <div class="square-image">
-                        <img src="images/ReSim.png" alt="resim">
-                    </div>
-                    <div class="info">
-                        <h3><a href="https://opendrivelab.com/ReSim"><b>ReSim:</b> Reliable World Simulation for Autonomous Driving</a></h3>
-                        <p>Jiazhi Yang, Kashyap Chitta, Shenyuan Gao, Long Chen, <b>Yuqian Shao</b>, Xiaosong Jia, Hongyang Li, Andreas Geiger, Xiangyu Yue, Li Chen</p>
-                        <p><strong>NeurIPS 2025 spotlight</strong></p>
-                        <small>Developed a controllable diffusion-based world model by combining real-world expert trajectories with diverse non-expert data from CARLA, enabling faithful simulation of both safe and hazardous driving behaviors; achieved up to 44% higher visual fidelity, 50%+ improved controllability, and boosted planning/policy performance on NAVSIM. <b><i>I'm responsible for the entire CARLA simulator data pipeline.</i></b></small>
-                    </div>
-                </div>
+                <section class="publications" id="publications" aria-labelledby="publications-title">
+                    <h2 id="publications-title">Publications &amp; Projects</h2>
 
-                <div class="card">
-                    <div class="square-image">
-                        <img src="images/DriveMoE.png" alt="drivemoe">
+                    <article class="paper" id="moveanyx">
+                        <a class="figure" href="images/moveanyx.jpg" aria-label="View the full MoveAnyX figure">
+                            <img src="images/moveanyx-preview.webp" width="900" height="384" loading="lazy" alt="MoveAnyX pipeline from animation and motion capture to simulated tasks and sensor data">
+                        </a>
+                        <div>
+                            <h3><a href="https://thinklab-sjtu.github.io/MoveAnyX/">MoveAnyX: Any Animation, Any Skeleton, Any Motion, Any Route, Anywhere on Any Backend for Configurable Humanoid Data Generation</a></h3>
+                            <p class="authors"><strong>Yuqian Shao</strong> et al.</p>
+                            <p class="resources">
+                                <span>Under review</span>
+                                <a href="https://thinklab-sjtu.github.io/MoveAnyX/">Project</a>
+                                <a href="https://github.com/Thinklab-SJTU/MoveAnyX">Code</a>
+                                <a href="https://thinklab-sjtu.github.io/MoveAnyX/docs/index.html">Docs</a>
+                            </p>
+                            <p>MoveAnyX adapts animation and motion capture data to different humanoid bodies, objects, and routes. It generates synchronized first-person and third-person observations in Unreal Engine and Isaac Sim.</p>
+                        </div>
+                    </article>
+
+                    <article class="paper" id="bench2drive-speed">
+                        <a class="figure" href="images/bench2drive-speed.png" aria-label="View the full Bench2Drive-Speed illustration">
+                            <img src="images/bench2drive-speed-preview.webp" width="900" height="752" loading="lazy" alt="Drivers request different speeds, overtaking, and following, while the car must keep passengers comfortable and obey traffic rules">
+                        </a>
+                        <div>
+                            <h3><a href="https://thinklab-sjtu.github.io/Bench2Drive-Speed/">Can Users Specify Driving Speed? Bench2Drive-Speed: Benchmark and Baselines for Desired-Speed Conditioned Autonomous Driving</a></h3>
+                            <p class="authors"><strong>Yuqian Shao</strong>, Xiaosong Jia, Langechuan Liu, Junchi Yan</p>
+                            <p class="resources">
+                                <span>Under review</span>
+                                <a href="https://thinklab-sjtu.github.io/Bench2Drive-Speed/">Project</a>
+                                <a href="https://arxiv.org/abs/2603.25672">Paper</a>
+                                <a href="https://github.com/Thinklab-SJTU/Bench2Drive-Speed">Code</a>
+                                <a href="https://huggingface.co/datasets/rethinklab/Bench2Drive-Speed">Dataset</a>
+                            </p>
+                            <p>We collected 2,100 expert driving clips to test how well policies follow speed targets and instructions to overtake or follow another vehicle. Training on relabeled driving logs yielded similar speed control, but overtaking remained difficult.</p>
+                        </div>
+                    </article>
+
+                    <article class="paper" id="bench2drive-vl">
+                        <a class="figure" href="images/b2dvl_abstract_module.png" aria-label="View the full Bench2Drive-VL diagram">
+                            <img src="images/bench2drive-vl-preview.webp" width="900" height="900" loading="lazy" alt="Bench2Drive-VL components for annotation, inference, evaluation, and visualization">
+                        </a>
+                        <div>
+                            <h3><a href="https://thinklab-sjtu.github.io/Bench2Drive-VL/">Bench2Drive-VL: Benchmarks for Closed-Loop Autonomous Driving with Vision-Language Models</a></h3>
+                            <p class="authors">Xiaosong Jia, <strong>Yuqian Shao</strong>, Zhenjie Yang, Qifeng Li, Zhiyuan Zhang, Junchi Yan</p>
+                            <p class="resources">
+                                <span>IEEE TPAMI</span>
+                                <a href="https://thinklab-sjtu.github.io/Bench2Drive-VL/">Project</a>
+                                <a href="https://doi.org/10.1109/TPAMI.2026.3761762">Paper</a>
+                                <a href="https://arxiv.org/abs/2604.01259">arXiv</a>
+                                <a href="https://github.com/Thinklab-SJTU/Bench2Drive-VL">Code</a>
+                            </p>
+                            <p>Bench2Drive-VL evaluates vision-language models as they drive in CARLA. DriveCommenter generates questions and reference answers from the live simulation, even when a vehicle leaves the road or recovers from a mistake.</p>
+                        </div>
+                    </article>
+
+                    <article class="paper" id="drivemoe">
+                        <a class="figure" href="images/DriveMoE.png" aria-label="View the full DriveMoE architecture">
+                            <img src="images/drivemoe-preview.webp" width="900" height="900" loading="lazy" alt="DriveMoE architecture with visual experts and skill-specific driving experts">
+                        </a>
+                        <div>
+                            <h3><a href="https://arxiv.org/abs/2505.16278">DriveMoE: Mixture-of-Experts for Vision-Language-Action Model in End-to-End Autonomous Driving</a></h3>
+                            <p class="authors">Zhenjie Yang*, Yilin Chai*, Xiaosong Jia*, Qifeng Li, <strong>Yuqian Shao</strong>, Xuekai Zhu, Haisheng Su, Junchi Yan</p>
+                            <p class="resources">
+                                <span>CVPR 2026</span>
+                                <a href="https://arxiv.org/abs/2505.16278">Paper</a>
+                            </p>
+                            <p>DriveMoE selects camera views by scene and routes driving decisions to experts trained for different maneuvers. I generated the ground truth for the visual routing module.</p>
+                        </div>
+                    </article>
+
+                    <article class="paper" id="resim">
+                        <a class="figure" href="images/ReSim.png" aria-label="View the full ReSim diagram">
+                            <img src="images/resim-preview.webp" width="900" height="901" loading="lazy" alt="ReSim combines real and simulated trajectories for driving scene generation and planning">
+                        </a>
+                        <div>
+                            <h3><a href="https://opendrivelab.com/ReSim">ReSim: Reliable World Simulation for Autonomous Driving</a></h3>
+                            <p class="authors">Jiazhi Yang, Kashyap Chitta, Shenyuan Gao, Long Chen, <strong>Yuqian Shao</strong>, Xiaosong Jia, Hongyang Li, Andreas Geiger, Xiangyu Yue, Li Chen</p>
+                            <p class="resources">
+                                <span>NeurIPS 2025 · Spotlight</span>
+                                <a href="https://opendrivelab.com/ReSim">Project</a>
+                                <a href="https://arxiv.org/abs/2506.09981">Paper</a>
+                                <a href="https://github.com/OpenDriveLab/ReSim">Code</a>
+                            </p>
+                            <p>ReSim combines real driving data with simulated non-expert trajectories to model hazardous situations that rarely appear in expert demonstrations. I built the CARLA data pipeline.</p>
+                        </div>
+                    </article>
+                </section>
+
+                <section class="internships" id="internships" aria-labelledby="internships-title">
+                    <h2 id="internships-title">Internships</h2>
+                    <article>
+                        <div class="entry">
+                            <h3>Huawei <span>World Models</span></h3>
+                            <p class="dates"><time datetime="2026-08">Aug 2026</time> – <time datetime="2026-11">Nov 2026</time></p>
+                        </div>
+                        <p>I built an Isaac Sim pipeline to configure robot manipulation scenes, generate action sequences, and collect reference data. I also built a system to evaluate long-horizon video generation. It checks whether models track objects while they are out of view, complete each task step, and reach the intended final state.</p>
+                    </article>
+                    <article>
+                        <div class="entry">
+                            <h3><a href="https://memtensor.com/about/">MemTensor</a> <span>AI Agents for Education</span></h3>
+                            <p class="dates"><time datetime="2025-07">Jul 2025</time></p>
+                        </div>
+                        <p>I built and evaluated LLM agents that plan personalized learning paths for Xingtu (<span lang="zh-CN">星图</span>), an AI tutoring platform at SJTU. I helped develop a module that uses task decomposition and multi-step reasoning to generate knowledge maps.</p>
+                    </article>
+                </section>
+
+                <section class="education" id="education" aria-labelledby="education-title">
+                    <h2 id="education-title">Education</h2>
+                    <div class="entry">
+                        <p><a href="https://www.cs.sjtu.edu.cn/">Shanghai Jiao Tong University</a> <span>Master’s student, School of Computer Science</span></p>
+                        <p class="dates"><time datetime="2025-09">Sep 2025</time> – Present</p>
                     </div>
-                    <div class="info">
-                        <h3><a href="https://arxiv.org/abs/2505.16278"><b>DriveMoE:</b> Mixture-of-Experts for Vision-Language-Action Model in End-to-End Autonomous Driving</a></h3>
-                        <p>Zhenjie Yang*, Yilin Chai*, Xiaosong Jia*, Qifeng Li, <b>Yuqian Shao</b>, Xuekai Zhu, Haisheng Su, Junchi Yan</p>
-                        <p><strong>CVPR 2026</strong></p>
-                        <small>DriveMoE proposed a MoE framework with scene-specific visual and skill-specific action experts to reduce multi-view redundancy and handle complex driving behaviors, improving efficiency and robustness. <b><i>I'm responsible for generating ground truth for the scene-specific visual MoE.</i></b></small>
+                    <div class="entry">
+                        <p><a href="https://dii.nju.edu.cn/main.htm">Nanjing University</a> <span>Bachelor’s degree, Kuang Yaming Honors School</span></p>
+                        <p class="dates"><time datetime="2021-09">Sep 2021</time> – <time datetime="2025-06">Jun 2025</time></p>
                     </div>
-                </div>
-            </section>
-            <section class="list">
-                <h2>Other Works</h2>
-            </section>
-            <section class="gallery">
-                <div class="card">
-                    <div class="square-image">
-                        <img src="images/iris_2023.jpg" alt="iris">
+                    <div class="entry">
+                        <p><a href="http://nkzx.tj.edu.cn/">Tianjin Nankai High School</a> <span>Senior High School</span></p>
+                        <p class="dates"><time datetime="2018-09">Sep 2018</time> – <time datetime="2021-06">Jun 2021</time></p>
                     </div>
-                    <div class="info">
-                        <h3><a href="https://meteorcollector.github.io/2024/02/iris-description/">iris</a></h3>
-                        <p>A popular astronomy-related bot, working in <b>100+ astronomy associations</b> in China.<br>
-                            Visit <a href="https://the-shell-of-iris.site/" target="_blank"><b>iris' official site</b></a> to learn more.
-                        <p><strong>Highlight</strong>: <a href="https://mp.weixin.qq.com/s/wVHx1HhBruFWlaR2rE1ddg" target="_blank">Nominated NJU Annual Figure.</a></p>
-                        <p><strong>Referenced by</strong>: <a href="https://github.com/Yu-Yang-Li/StarWhisper" tag="_blank">StarWhisper</a>, the first Chinese astronomy LLM.</p> 
+                    <div class="entry">
+                        <p><a href="http://tfls.tj.edu.cn/index.html">Tianjin Foreign Languages School</a> <span>Junior High School</span></p>
+                        <p class="dates"><time datetime="2015-09">Sep 2015</time> – <time datetime="2018-06">Jun 2018</time></p>
                     </div>
-                </div>
+                </section>
+
+                <section class="other" id="other-works" aria-labelledby="other-title">
+                    <h2 id="other-title">Other Works</h2>
+                    <article>
+                        <img src="images/iris_2023.jpg" alt="iris" loading="lazy" width="1600" height="1600">
+                        <div>
+                            <h3><a href="https://meteorcollector.github.io/2024/02/iris-description/">iris</a></h3>
+                            <p>An astronomy bot used by more than 100 astronomy associations in China. The project received a <a href="https://mp.weixin.qq.com/s/wVHx1HhBruFWlaR2rE1ddg">Nanjing University Annual Figure nomination</a> and was cited by <a href="https://github.com/Yu-Yang-Li/StarWhisper">StarWhisper</a>, a Chinese astronomy language model.</p>
+                            <p><a href="https://the-shell-of-iris.site/">Official website</a></p>
+                        </div>
+                    </article>
                 <!-- <div class="card">
                     <div class="square-image">
                         <img src="images/iris_live.jpg" alt="iris_live">
@@ -161,30 +251,33 @@
                             Based on Qt, "Excellent Term Project"</p> 
                     </div>
                 </div> -->
-                <div class="card">
-                    <div class="square-image">
-                        <img src="images/ship.png" alt="iris">
-                    </div>
-                    <div class="info">
-                        <h3><a href="https://meteorcollector.github.io/download/">Before university: OrzKMnO4 series</a></h3>
-                        <p>30th July 2017, I formed OrzKMnO4 studio<br>
-                            and made several games in the following 4 years.</p> 
-                    </div>
-                </div>
-            </section>
+                    <article>
+                        <img src="images/ship.png" alt="A spacecraft from the OrzKMnO4 series" loading="lazy" width="514" height="274">
+                        <div>
+                            <h3><a href="https://meteorcollector.github.io/download/">OrzKMnO4 series</a></h3>
+                            <p>I founded OrzKMnO4 Studio on July 30, 2017, and made several games over the next four years.</p>
+                        </div>
+                    </article>
+                </section>
+
+                <section class="poem">
+                    <h2>Don't stop imagining...</h2>
+                    <p lang="zh-CN">共鸣的钟失窃，秋风横越河与田埂，城垣搁浅。<br>
+                        自语的书生锈，月光投下火与树叶，海堤遗散。<br>
+                        雾中的丝绳，水中的锁链，攀风的壁虎断了一万次尾；<br>
+                        一万次星河落尽时重叠着步履，不要问它走了多远——<br>
+                        踩过的开满鲜花，新生的犁向荒原。</p>
+                </section>
+            </div>
+            <div class="seabed" aria-hidden="true">
+                <img src="images/reef-bed.webp" alt="" width="2400" height="540" loading="lazy" decoding="async">
+            </div>
         </main>
 
-        <section class="list">
-            <h2>Don't stop imagining...</h2>
-            <p class="txt">共鸣的钟失窃，秋风横越河与田埂，城垣搁浅。<br>
-                自语的书生锈，月光投下火与树叶，海堤遗散。<br>    
-                雾中的丝绳，水中的锁链，攀风的壁虎断了一万次尾；<br>     
-                一万次星河落尽时重叠着步履，不要问它走了多远——<br>
-                踩过的开满鲜花，新生的犁向荒原。</p>
-        </section>
-
         <footer>
-            <p>Copyright © 2024 MeteorCollector All Rights Reserved.</p>
+            <p>Copyright © 2024 MeteorCollector All Rights Reserved.
+                <button type="button" class="reef-toggle" hidden>Hide fish</button>
+            </p>
         </footer>
     </body>
 

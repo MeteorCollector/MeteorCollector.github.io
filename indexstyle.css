@@ -67,151 +67,375 @@ header li {
     transform: translate(0, -10px);
     text-shadow:0 16px 32px 0 rgba(48, 55, 66, 0.15);
 }
-.list {
-    margin: 100px, 100px;
+
+/* Keep the original 60vw reading column and leave the wider margin on the right. */
+.profile, footer p {
+    width: clamp(720px, 60vw, 960px);
+    max-width: 88%;
+    margin-left: max(10%, calc(50% - 640px));
 }
-.list h2 {
-    margin-top: 100px;
-    margin-left: 10vw;
-    color: black;
-    font-size: 24px;
-    /* font-family: "Lucida Console", "Consolas"; */
-    line-height: 40px;
-    transition: all 0.5s;
-    animation: fadeIn 1.5s;
+.profile {
+    --ink: #142438;
+    --muted: #506074;
+    --link: #155987;
+    --rule: #dce2e8;
+    padding-block: clamp(36px, 4vw, 64px);
+    font: 1rem/1.55 "Segoe UI", system-ui, sans-serif;
+    color: #303d4c;
+    overflow-wrap: anywhere;
 }
-.list h2:hover {
-    transform: translate(0, -10px);
-    text-shadow:0 16px 32px 0 rgba(48, 55, 66, 0.15);
+.profile [id] {
+    scroll-margin-top: 88px;
 }
-.list p {
-    margin-top: 12px;
-    margin-left: 10vw;
-    margin-right: 28vw;
-    font-size: 16px;
-    /* font-family: "Lucida Console", "Consolas"; */
-    line-height: 21px;
-    transition: all 0.5s;
-    animation: fadeIn 1.5s;
+.profile section + section {
+    margin-top: clamp(38px, 3.6vw, 54px);
 }
-.list .txt {
-    color: black;
-    opacity: 60%;
+.profile h2 {
+    font: 600 clamp(1.5rem, 2vw, 1.75rem)/1.22 Georgia, "Times New Roman", serif;
+    color: var(--ink);
+    letter-spacing: -0.02em;
 }
-.list .txt:hover {
-    /* transform: translate(0, -10px); */
-    text-shadow:0 16px 32px 0 rgba(48, 55, 66, 0.15);
+.profile section:not(.bio, .poem) h2 {
+    padding-bottom: 10px;
+    border-bottom: 1px solid #96a7b8;
 }
-.list .ref {
-    color: black;
-    opacity: 100%;
+.profile h3 {
+    font-size: 1.125rem;
+    font-weight: 650;
+    line-height: 1.34;
+    color: var(--ink);
+    letter-spacing: -0.012em;
+    text-wrap: pretty;
 }
-.list a {
-    color: black;
-    text-decoration: none;
+.profile a {
+    color: var(--link);
+    text-underline-offset: 0.18em;
+    text-decoration: underline 1px transparent;
 }
-.list a:hover {
-    text-decoration: underline;
+.profile a:hover, .profile a:focus-visible {
+    color: var(--link);
+    text-decoration-color: currentColor;
 }
-/* .gallery {
-    padding: 100px 10vw 80px;
-} */
-.gallery .card {
-    margin-top: 5vw;
-    margin-left: 10vw;
-    margin-right: 30vw;
-    border-radius: 10px;;
+.profile a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+}
+.profile h3 a {
+    color: inherit;
+}
+.identity, .entry {
     display: flex;
-    justify-content: flex-start;
-    align-items: flex-start;
-    transition: all 0.5s;
-    animation: fadeIn 1.5s;
-    background-color:rgba(255, 255, 255, 0.75)
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem 2rem;
 }
-.gallery .card:hover {
-    transform: translate(0, -10px);
-    background-color: cyan;
-    box-shadow:0 16px 32px 0 rgba(48, 55, 66, 0.15);
+.identity {
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 14px;
 }
-.gallery h3 {
-    color: black;
-    font-size: 16px;
-    /* font-family: "Lucida Console", "Consolas"; */
-    line-height: 32px;
+.identity h2 {
+    font-size: clamp(1.95rem, 3vw, 2.4rem);
 }
-
-.gallery p {
-    color: black;
-    font-size: 14px;
-    /* font-family: "Lucida Console", "Consolas"; */
-    line-height: 28px;
-    opacity: 60%
+.identity h2 span {
+    display: inline-block;
+    margin-left: 0.24em;
+    color: var(--muted);
+    font: 400 0.64em/1.2 "Songti SC", SimSun, serif;
+    letter-spacing: 0.055em;
 }
-
-.gallery .info small {
-    display: none;
-    color: black;
-    font-size: 12px;
-    /* font-family: "Lucida Console", "Consolas"; */
-    line-height: 16px;
-    opacity: 0;
-    max-height: 0;
-    overflow: hidden;
-    transition: all 0.3s ease;
+.contact, .resources {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 20px;
+    font-size: 0.9375rem;
+    font-weight: 600;
 }
-
-
-.gallery .card:hover .info small {
-    display: block;
-    opacity: 60%;
-    max-height: 256px;
+.contact a {
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+}
+.contact svg {
+    width: 1.13em;
+    height: 1.13em;
+}
+.bio p {
+    font-size: clamp(1rem, 1.24vw, 1.075rem);
+    text-wrap: pretty;
+}
+.bio p + p {
     margin-top: 8px;
 }
-
-.gallery a {
-    color: black;
-    text-decoration: none;
+.bio p a, .other p a {
+    text-decoration-color: #b3cbdc;
 }
-.gallery a:hover {
-    text-decoration: underline;
-    opacity: 100%;
+.profile article {
+    padding-top: 22px;
 }
-
-.gallery .square-image {
-    width: 256px;
-    height: 256px;
-    overflow: hidden;
-    border-radius: 10px;;
-    flex: 0 0 256px;
+.profile article + article {
+    margin-top: 22px;
+    border-top: 1px solid var(--rule);
 }
-
-.gallery .square-image img {
-    width: auto;
-    height: 100%;
-    object-fit: cover;
+.paper, .other article {
+    display: grid;
+    grid-template-columns: 28% minmax(0, 1fr);
+    gap: clamp(22px, 2.2vw, 32px);
+    align-items: center;
 }
-.gallery .info {
-    margin-left: 32px;
-    margin-right: 32px;
-    margin-bottom: 32px;
-    margin-top: 32px;
+.figure {
+    display: block;
+    cursor: zoom-in;
+}
+.figure img, .other img {
+    display: block;
+    margin: auto;
+    width: 100%;
+    height: auto;
+    max-height: 206px;
+    object-fit: contain;
+}
+.paper p, .other p {
+    margin-top: 7px;
+}
+.authors {
+    font-size: 0.9375rem;
+    color: var(--muted);
+    line-height: 1.52;
+}
+.authors strong {
+    color: var(--ink);
+    white-space: nowrap;
+}
+.resources {
+    gap: 4px 14px;
+}
+.resources span {
+    color: #334458;
+}
+.resources span::after {
+    content: "";
+    margin-left: 14px;
+    border-right: 1px solid #bac6d1;
+}
+.entry span {
+    margin-left: 0.6em;
+    color: var(--muted);
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: normal;
+}
+.dates {
+    color: var(--muted);
+    font-size: 0.9375rem;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+.internships article > p {
+    margin-top: 7px;
+    text-wrap: pretty;
+}
+.education .entry {
+    padding: 13px 0;
+}
+.education .entry + .entry {
+    border-top: 1px solid var(--rule);
+}
+.education a {
+    color: var(--ink);
+    font-weight: 600;
+}
+.other article {
+    grid-template-columns: 19% minmax(0, 1fr);
+}
+.other img {
+    max-height: 160px;
+}
+.poem {
+    padding-top: 44px;
+    border-top: 1px solid var(--rule);
+    text-align: center;
+}
+.poem h2 {
+    font-size: 1.45rem;
+    font-weight: 400;
+    font-style: italic;
+}
+.poem p {
+    margin-top: 20px;
+    font: 1rem/2 "Songti SC", SimSun, serif;
+    color: var(--muted);
 }
 footer {
-    margin-top: 120px;
+    position: relative;
+    padding: 30px 0;
     background-color: black;
     color: white;
-    height: 120px;
-    display: flex;
-    justify-content: left;
-    align-items: center;
-    font-size: 16px;
-    line-height: 1.8em;
+    font: 16px/1.8 "Lucida Console", "Consolas";
 }
 footer p {
-    margin-left: 10vw;
-    font-family: "Lucida Console", "Consolas";
-    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px 24px;
 }
+@media (max-width: 980px) {
+    .profile, footer p {
+        margin-inline: auto;
+    }
+}
+@media (max-width: 900px) {
+    .entry span {
+        display: block;
+        margin: 4px 0 0;
+    }
+}
+@media (max-width: 720px) {
+    .profile article {
+        padding-top: 18px;
+    }
+    .identity {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+    .paper, .other article {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+    .figure img {
+        max-height: 250px;
+    }
+    .figure {
+        width: min(100%, 420px);
+        margin: auto;
+    }
+    .other img {
+        max-width: 220px;
+    }
+    .entry {
+        flex-direction: column;
+        gap: 4px;
+    }
+    .entry span {
+        font-size: 0.9375rem;
+    }
+    .resources {
+        gap: 4px 16px;
+    }
+    .resources span {
+        flex-basis: 100%;
+    }
+    .resources span::after {
+        display: none;
+    }
+    .poem p {
+        font-size: clamp(0.875rem, 3.48vw, 1rem);
+        text-wrap: balance;
+    }
+    footer {
+        font-size: 14px;
+    }
+}
+
+/* Fit the same cover on screens narrower than the original wordmark. */
+@media (max-width: 660px) {
+    .front h1 {
+        font-size: 9.6vw;
+    }
+    .front blockquote {
+        font-size: clamp(12px, 3vw, 18px);
+        text-wrap: balance;
+        line-height: 2;
+    }
+}
+@media (max-width: 380px) {
+    header li {
+        margin-right: 2vw;
+    }
+    header a {
+        font-size: 14px;
+    }
+}
+
+/* The fish and their reading mask sit behind all the content. */
+main {
+    position: relative;
+    isolation: isolate;
+}
+.reef, .reef-mask {
+    pointer-events: none;
+    user-select: none;
+}
+.seabed {
+    position: relative;
+    z-index: -3;
+    pointer-events: none;
+    user-select: none;
+    height: clamp(154px, 22.5vw, 540px);
+}
+.seabed img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% bottom;
+    opacity: 0.83;
+}
+.reef {
+    position: absolute;
+    inset: auto 0 0;
+    z-index: -2;
+    contain: strict;
+}
+.reef-mask {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    z-index: -1;
+}
+.reef canvas, .reef i {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.reef canvas {
+    opacity: 0;
+    height: auto;
+    will-change: transform;
+}
+.reef i {
+    width: 96px;
+    height: 96px;
+    margin: -48px;
+    border-radius: 50%;
+    border: 1px solid #568aa7;
+    animation: ripple 1.3s ease-out both;
+}
+@keyframes ripple {
+    from { transform: scale(0.12); opacity: 0.48; }
+    to { transform: scale(1.45); opacity: 0; }
+}
+.reef-toggle {
+    background: none;
+    border: 0;
+    color: #ced9e5;
+    font: inherit;
+    font-size: 14px;
+    padding: 8px 0;
+    cursor: pointer;
+}
+.reef-toggle:hover, .reef-toggle:focus-visible {
+    color: white;
+    text-decoration: underline;
+}
+@media print {
+    .reef, .reef-mask, .seabed, .reef-toggle { display: none; }
+}
+
+/* anim.html still uses the standalone circle demo. */
 .circles-container {
     position: fixed;
     top: 0;
